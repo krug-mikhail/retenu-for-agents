@@ -1,0 +1,11 @@
+{
+  "name": "retenu",
+  "displayName": "Retenu",
+  "version": "1.0.0",
+  "description": "The videos you save, there when you code. Your agent looks in your Retenu notebook (Instagram, TikTok and Facebook videos turned into notes) when a task matches something you saved.",
+  "author": { "name": "Retenu", "url": "https://retenu.app" },
+  "homepage": "https://retenu.app",
+  "repository": "https://github.com/krug-mikhail/retenu-for-agents",
+  "license": "MIT",
+  "keywords": ["mcp", "context", "notes", "instagram", "tiktok", "youtube", "second-brain"]
+}

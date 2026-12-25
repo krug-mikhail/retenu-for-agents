@@ -1,0 +1,15 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "retenu",
+  "description": "Retenu for coding agents",
+  "owner": { "name": "Retenu", "email": "hello@retenu.app" },
+  "plugins": [
+    {
+      "name": "retenu",
+      "description": "The videos you save, there when you code.",
+      "category": "productivity",
+      "source": "./",
+      "homepage": "https://retenu.app"
+    }
+  ]
+}

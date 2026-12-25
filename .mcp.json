@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "retenu": { "type": "http", "url": "https://api.retenu.app/mcp" }
+  }
+}
