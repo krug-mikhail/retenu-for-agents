@@ -12,7 +12,7 @@ In a session:
 /plugin install retenu --marketplace krug-mikhail/retenu-for-agents
 ```
 
-Or in your shell:
+Before Claude Code 2.1.275, or in your shell:
 
 ```
 claude plugin marketplace add krug-mikhail/retenu-for-agents
