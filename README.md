@@ -1,5 +1,7 @@
 # Retenu for coding agents
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-krug-mikhail-retenu-for-agents-ad4175f2/badge.svg)](https://www.tensorblock.co/mcp/servers/github-krug-mikhail-retenu-for-agents-ad4175f2)
+
 You save a video about a landing page trick on a Tuesday night. Three weeks later you are building a landing page, and it is gone.
 
 With this, your agent finds it for you. You share videos to [Retenu](https://retenu.app) from your iPhone as you scroll; each one becomes a note with the steps, the tools, the prompts and what is said in it. When you work, your agent looks in that notebook and brings back what fits the task, with the link to the video.
