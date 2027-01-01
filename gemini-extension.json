@@ -1,0 +1,10 @@
+{
+  "name": "retenu",
+  "version": "1.0.0",
+  "description": "The videos you save, there when you code. Gemini CLI looks in your Retenu notebook (Instagram, TikTok and Facebook videos turned into notes) when a task matches something you saved. Read-only.",
+  "mcpServers": {
+    "retenu": {
+      "httpUrl": "https://api.retenu.app/mcp"
+    }
+  }
+}

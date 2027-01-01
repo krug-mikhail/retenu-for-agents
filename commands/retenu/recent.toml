@@ -1,0 +1,4 @@
+description = "Go through what I saved lately and pick what is worth trying"
+prompt = """
+Use the `recent` skill of the retenu extension. Number of days: {{args}} (7 when empty)
+"""

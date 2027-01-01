@@ -1,0 +1,6 @@
+description = "What did I save that helps with this task?"
+prompt = """
+Use the `context` skill of the retenu extension for this task: {{args}}
+
+If no task is given, use what we are working on in this session.
+"""

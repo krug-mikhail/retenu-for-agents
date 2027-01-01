@@ -1,0 +1,4 @@
+description = "Find a saved video and turn it into a plan for this project"
+prompt = """
+Use the `build` skill of the retenu extension. Video to look for: {{args}}
+"""

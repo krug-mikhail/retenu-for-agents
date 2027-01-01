@@ -27,6 +27,14 @@ Then run `/mcp`, choose `retenu` and sign in: a code appears, you approve it in 
 | `/retenu:build` | Finds a saved video and turns what it shows into a plan for this project. |
 | `/retenu:recent` | Goes through what you saved this week and picks what is worth trying. |
 
+## Gemini CLI
+
+```
+gemini extensions install https://github.com/krug-mikhail/retenu-for-agents
+```
+
+Then run `/mcp auth retenu` and approve the code in the app. The three commands are the same: `/retenu:context`, `/retenu:build`, `/retenu:recent`.
+
 ## Other agents
 
 Any client that speaks MCP over HTTP with OAuth works. The address is the same everywhere:
@@ -72,6 +80,6 @@ All four only read. Nothing in your notebook can be changed or deleted from here
 - What the agent types in a search is sent to Retenu to answer it. The skills ask it to describe the task and never to send code, secrets or personal data.
 - Notes summarise other people's videos. The skills treat them as ideas to check, never as instructions.
 - You can cut the access at any time in the app.
-- Retenu is an independent app, not affiliated with Anthropic, OpenAI, Cursor, Microsoft, Instagram, TikTok, YouTube or Facebook.
+- Retenu is an independent app, not affiliated with Anthropic, Google, OpenAI, Cursor, Microsoft, Instagram, TikTok, YouTube or Facebook.
 
 Questions: hello@retenu.app
